@@ -8,7 +8,7 @@
 
 ```
 Assignment-1-Solution.pdf   full written solutions (5 questions)
-code/                       one small Python script per question
+one small Python script per question
 ```
 
 ## How to run the code
@@ -16,7 +16,6 @@ code/                       one small Python script per question
 Only plain Python 3 is needed. No installs.
 
 ```
-cd code
 python q1_queue.py
 python q2_lcg_ks.py
 python q3_variates.py
